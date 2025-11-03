@@ -1,0 +1,27 @@
+
+
+
+.navbar-container{
+    position:fixed;
+    top:0;
+    background: linear-gradient(to right, rgba(145, 92, 28, 0.637), rgba(182, 159, 126, 0.559));
+    height:70px;
+    width:99vw;
+    display: flex;
+    flex-direction: row;
+    width:99%;
+    justify-content: center;
+    align-content: center;
+    gap:40px;
+    z-index:1;
+}
+
+
+
+.navbar-container a{
+    margin-top: 20px;
+    width:100px;
+    color:aliceblue;
+    height: 80%;
+    text-align: center;
+}
